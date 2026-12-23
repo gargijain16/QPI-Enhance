@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Generated data
+data/raw/*
+!data/raw/.gitkeep
+
+# Temporary files
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+
+# Generated outputs
+results/*.pdf
+results/*.npz
